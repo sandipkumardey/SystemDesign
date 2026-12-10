@@ -9,3 +9,4 @@ This repo is for SystemDesign...
 - [ ]  **Latency, Throughout and Performance**
 - [ ]  **Fault Tolerance & Redundancy**
 - [x]  **CAP Theorm**
+- [ ]  AI System Design
